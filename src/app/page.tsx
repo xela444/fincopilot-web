@@ -10,7 +10,7 @@ import {
   RefreshCw,
   Code2,
 } from "lucide-react";
-
+import { AdBanner } from "@/components/AdBanner";
 interface MetricItem {
   symbol?: string;
   name?: string;
@@ -352,6 +352,7 @@ export default function HomePage() {
             </div>
           )}
         </section>
+
       </div>
     </main>
   );
